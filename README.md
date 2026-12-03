@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.0 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
+  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.1 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
 </p>
 
 CJ7 GAME ENGINE is a Magisk module that detects when a game becomes the foreground
