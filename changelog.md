@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Fix adding package patterns containing the documented `?` wildcard through the WebUI.
+
 ## 1.0.3
 
 - Improve foreground package parsing for more Android 10-15 `dumpsys` layouts.
