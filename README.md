@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.2 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
+  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.3 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
 </p>
 
 CJ7 GAME ENGINE is a Magisk module that detects when a game becomes the foreground
@@ -180,7 +180,7 @@ Detailed device notes: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
 ## Installation
 
 1. Install Magisk 27+ and enable **Zygisk** in the Magisk app if you want early detection.
-2. Download `cj7_game_engine-v1.0.2.zip` from the repository.
+2. Download `cj7_game_engine-v1.0.3.zip` from the repository.
 3. Magisk app → **Modules** → **Install from storage** → select the ZIP.
 4. Reboot.
 5. Open the WebUI: tap **Action** on the module card (Magisk starts a local server on

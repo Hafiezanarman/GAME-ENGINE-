@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Improve foreground package parsing for more Android 10-15 `dumpsys` layouts.
+- Show the detected foreground app in the Live Session card while the daemon is waiting.
+- Include foreground detection status and package tracking information in the WebUI API.
+
 ## 1.0.2
 
 - Detect foreground games by recognized game-engine libraries, even when their package is not in `games.list`.
