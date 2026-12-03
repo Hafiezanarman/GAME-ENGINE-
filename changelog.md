@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Bump the module release version; no functional changes.
+
 ## 1.0.4
 
 - Fix adding package patterns containing the documented `?` wildcard through the WebUI.
