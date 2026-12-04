@@ -1,7 +1,10 @@
 # Changelog
 
-## 1.0.7
+## 1.0.8
 
+- Refresh the WebUI with a cleaner, more professional dashboard layout and improved mobile styling.
+
+## 1.0.7
 - Fix the optional network latency probe reporting the minimum RTT as the average.
 - Support both `rtt` and `round-trip` ping summary labels.
 

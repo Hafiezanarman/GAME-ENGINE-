@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.7 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
+  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.8 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
 </p>
 
 CJ7 GAME ENGINE is a Magisk module that detects when a game becomes the foreground
@@ -59,7 +59,7 @@ Additional behaviour:
 
 - **Two detection paths**: instant Zygisk events and an authoritative foreground scan that
   falls back to the kernel top-app group when `dumpsys` is slow or changes format.
-- **WebUI with per-tweak switches**: dark purple liquid-glass page served locally, with
+- **WebUI with per-tweak switches**: a polished dark dashboard served locally, with
   engine on/off toggles, profile selection, a game watchlist editor, a "detect foreground
   app" helper, a searchable installed-app list with one-tap add and a live log view.
 - **Per-game profile overrides** in a plain-text list.
@@ -180,7 +180,7 @@ Detailed device notes: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
 ## Installation
 
 1. Install Magisk 27+ and enable **Zygisk** in the Magisk app if you want early detection.
-2. Download `cj7_game_engine-v1.0.7.zip` from the repository.
+2. Download `cj7_game_engine-v1.0.8.zip` from the repository.
 3. Magisk app → **Modules** → **Install from storage** → select the ZIP.
 4. Reboot.
 5. Open the WebUI: tap **Action** on the module card (Magisk starts a local server on
@@ -353,7 +353,7 @@ The native bridge requires only `clang` (no NDK, no libc):
 
 ```sh
 ./zygisk/build-native.sh          # builds zygisk/arm64-v8a.so and verifies it
-./build.sh                        # builds dist/cj7_game_engine-v1.0.7.zip + sha256
+./build.sh                        # builds dist/cj7_game_engine-v1.0.8.zip + sha256
 ```
 
 An NDK path is also provided (`zygisk/src/Android.mk`, `Application.mk`). The canonical
