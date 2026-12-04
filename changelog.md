@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Add a searchable installed-app list with a one-tap add action for each package.
+- Mark apps already on the game watchlist and show list loading/search status.
+
 ## 1.0.5
 
 - Bump the module release version; no functional changes.
