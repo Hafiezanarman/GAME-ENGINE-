@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.7
+
+- Fix the optional network latency probe reporting the minimum RTT as the average.
+- Support both `rtt` and `round-trip` ping summary labels.
+
 ## 1.0.6
 
 - Add a searchable installed-app list with a one-tap add action for each package.
