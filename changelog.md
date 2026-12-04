@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.10
+
+- Bundle static arm64 BusyBox 1.38.0 with `httpd`/CGI and `wget` applets for the Magisk Action WebUI.
+- Include the corresponding upstream source archive and GPL license material.
+
+## 1.0.9
+
+- Detect top-app game-engine processes when Android reports a non-game focused package, fixing missed Unity foreground sessions on affected builds.
+
 ## 1.0.8
 
 - Refresh the WebUI with a cleaner, more professional dashboard layout and improved mobile styling.

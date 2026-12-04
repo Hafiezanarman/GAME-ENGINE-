@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.8 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
+  <code>cj7_game_engine</code> &nbsp;·&nbsp; version 1.0.10 &nbsp;·&nbsp; Magisk 27+ &nbsp;·&nbsp; arm64-v8a
 </p>
 
 CJ7 GAME ENGINE is a Magisk module that detects when a game becomes the foreground
@@ -70,6 +70,9 @@ Additional behaviour:
   standard Android tools (`getprop`, `dumpsys`, `pidof`, `awk`, `sed`, `grep`).
 - **Silent and offline by default**: no telemetry, no external servers. The optional WebUI
   binds to `127.0.0.1` only, and the optional gateway ICMP probe is disabled by default.
+- **Bundled BusyBox 1.38.0**: static arm64 `httpd`/CGI and `wget` applets power the Magisk
+  Action WebUI without requiring a separate BusyBox installation. Its GPL source archive
+  and license are included under `licenses/`.
 
 ## What this module does not do
 
@@ -180,7 +183,7 @@ Detailed device notes: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
 ## Installation
 
 1. Install Magisk 27+ and enable **Zygisk** in the Magisk app if you want early detection.
-2. Download `cj7_game_engine-v1.0.8.zip` from the repository.
+2. Download `cj7_game_engine-v1.0.10.zip` from the repository.
 3. Magisk app → **Modules** → **Install from storage** → select the ZIP.
 4. Reboot.
 5. Open the WebUI: tap **Action** on the module card (Magisk starts a local server on
@@ -267,8 +270,9 @@ and works offline.
 
 - **KernelSU, APatch, MMRL, WebUI-X**: the manager serves `webroot/` and injects its root
   bridge; the page calls `common/webui_api.sh` with fixed commands.
-- **Magisk**: tap the module's **Action** button. `action.sh` finds a busybox build with
-  `httpd`/`wget`, starts it bound to **`127.0.0.1` only** on the first free port between
+- **Magisk**: tap the module's **Action** button. `action.sh` uses the bundled BusyBox
+  (or a manager-provided build if the bundled copy is unavailable), starts `httpd` bound
+  to **`127.0.0.1` only** on the first free port between
   8123 and 8133, and opens the page. Use `sh action.sh stop` to stop it.
 - **Manual**: `su -c 'sh /data/adb/modules/cj7_game_engine/action.sh'` prints the URL.
 
@@ -353,7 +357,7 @@ The native bridge requires only `clang` (no NDK, no libc):
 
 ```sh
 ./zygisk/build-native.sh          # builds zygisk/arm64-v8a.so and verifies it
-./build.sh                        # builds dist/cj7_game_engine-v1.0.8.zip + sha256
+./build.sh                        # builds dist/cj7_game_engine-v1.0.10.zip + sha256
 ```
 
 An NDK path is also provided (`zygisk/src/Android.mk`, `Application.mk`). The canonical
@@ -403,7 +407,7 @@ made that they were run on this machine.
 | Values not restored | Check for `[SKIP] restore … value changed externally`; the platform deliberately wins. |
 | Daemon not running | `cat /data/adb/cj7_game_engine/run/daemon.lock/pid`; `kill -0 <pid>`; reboot. |
 | WebUI shows "no root bridge" | Open it from a supported manager, or use the module Action button instead of a plain browser. |
-| Action button prints no URL | `sh /data/adb/modules/cj7_game_engine/action.sh` and read its output; busybox must provide `httpd` and `wget`. |
+| Action button prints no URL | `sh /data/adb/modules/cj7_game_engine/action.sh` and read its output; the package includes BusyBox with `httpd` and `wget`. |
 | WebUI changes do not apply | Some keys are read when the next session starts; check the log for `webui: set …` and the active profile. |
 
 ## Project layout
